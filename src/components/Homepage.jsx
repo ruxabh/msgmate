@@ -1,47 +1,4 @@
-// import React from 'react';
-// import AllLibrary from './AllLibrary';
-// import AllMessages from './AllMessages';
-// import AllContacts from './AllContacts';
-// import AllGroups from './AllGroups';
-// import Sendsms from './Sendsms';
-// // import HomeMessageForm from './HomeMessageForm';
 
-// function Homepage() {
-//   return (
-//     <main className="dashboard-page">
-//       <div className="dashboard-container">
-//         <section className="dashboard-intro">
-//           <div>
-//             <p className="eyebrow">WORKSPACE OVERVIEW</p>
-//             <h1>Welcome to <span>MsgFlow</span></h1>
-//             <p className="intro-copy">Manage your messages, contacts, groups and libraries from one place.</p>
-//           </div>
-//           <div className="intro-chip">
-//             <span className="status-dot" />
-//             Workspace ready
-//           </div>
-//         </section>
-
-//         <section className="dashboard-grid">
-//           <div className="dashboard-column">
-//             <AllLibrary />
-//             <AllMessages />
-//           </div>
-//           <div className="dashboard-column dashboard-compose">
-//             <Sendsms />
-//           </div>
-//           <div className="dashboard-column">
-//             <AllGroups />
-//             <AllContacts />
-//           </div>
-//         </section>
-//         <footer className="app-footer">Made for simpler communication <span>•</span> MsgFlow</footer>
-//       </div>
-//     </main>
-//   );
-// }
-
-// export default Homepage;
 
 
 import React from 'react';
@@ -50,7 +7,7 @@ import AllMessages from './AllMessages';
 import AllContacts from './AllContacts';
 import AllGroups from './AllGroups';
 import Sendsms from './Sendsms';
-// import HomeMessageForm from './HomeMessageForm';
+
 
 function Homepage() {
   return (
